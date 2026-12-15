@@ -1,0 +1,4 @@
+# Только для разработки и запуска тестов:
+#   pip install -r requirements-dev.txt
+#   pytest -q
+pytest>=8.0
