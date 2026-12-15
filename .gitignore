@@ -11,11 +11,20 @@ __pycache__/
 .dev.vars
 .dev.vars.*
 !.dev.vars.example
+dev.vars
 report.json
 bot-worker/secrets.json
 bot-worker/.wrangler/
 fixer_log.jsonl
 fixer_backups/
+
+# Маркетинг и контент-планы (лежат локально, в репозиторий не входят)
+vk/
+FUNNEL-PLAN.md
+CONTENT-PLAN.md
+VK-GUIDE.md
+bot/publish_max.py
+*.log
 
 # Build artifacts (PyInstaller)
 build/
