@@ -18,10 +18,10 @@ TOKEN_FILE = os.path.join(PROJECT_DIR, ".dev.vars")
 
 LINKS = {
     "site": "https://pc-diag.ru/",
-    "download": "https://github.com/progerman666/pc-diag/releases/latest",
+    "download": "https://github.com/evgvorobev/pc-diag/releases/latest",
     "vk": "https://vk.ru/club243150004",
     "tg": "https://t.me/remont_teh_ru",
-    "github": "https://github.com/progerman666/pc-diag",
+    "github": "https://github.com/evgvorobev/pc-diag",
 }
 
 WELCOME = (

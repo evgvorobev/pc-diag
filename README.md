@@ -9,15 +9,15 @@
 [![Python](https://img.shields.io/badge/python-3.11%2B-blue)](https://www.python.org/)
 [![Platform](https://img.shields.io/badge/platform-Windows%2010%2F11-lightgrey)]()
 [![License](https://img.shields.io/badge/license-MIT-green)](LICENSE)
-[![Tests](https://github.com/progerman666/pc-diag/actions/workflows/tests.yml/badge.svg)](https://github.com/progerman666/pc-diag/actions/workflows/tests.yml)
-[![Release](https://img.shields.io/github/v/release/progerman666/pc-diag)](https://github.com/progerman666/pc-diag/releases/latest)
-[![Downloads](https://img.shields.io/github/downloads/progerman666/pc-diag/total)](https://github.com/progerman666/pc-diag/releases)
+[![Tests](https://github.com/evgvorobev/pc-diag/actions/workflows/tests.yml/badge.svg)](https://github.com/evgvorobev/pc-diag/actions/workflows/tests.yml)
+[![Release](https://img.shields.io/github/v/release/evgvorobev/pc-diag)](https://github.com/evgvorobev/pc-diag/releases/latest)
+[![Downloads](https://img.shields.io/github/downloads/evgvorobev/pc-diag/total)](https://github.com/evgvorobev/pc-diag/releases)
 
 ![pc-diag — превью](docs/social-preview.png)
 
-**[Скачать](https://github.com/progerman666/pc-diag/releases/latest)** ·
+**[Скачать](https://github.com/evgvorobev/pc-diag/releases/latest)** ·
 **[Сайт](https://pc-diag.ru/)** ·
-**[Все релизы](https://github.com/progerman666/pc-diag/releases)**
+**[Все релизы](https://github.com/evgvorobev/pc-diag/releases)**
 
 ---
 
@@ -158,7 +158,7 @@
 ### Вариант 1: Portable (без установки, рекомендуется для выездов)
 
 1. Скачайте `pc-diag-win64-portable.zip` из
-   [Releases](https://github.com/progerman666/pc-diag/releases/latest).
+   [Releases](https://github.com/evgvorobev/pc-diag/releases/latest).
 2. Распакуйте **всю папку** — рядом должны лежать `pc-diag.exe`,
    `pc-diag-cli.exe` и папка `_internal`.
 3. Запустите `pc-diag.exe` — откроется окно, диагностика начнётся сама.
@@ -171,7 +171,7 @@
 ### Вариант 2: Установщик
 
 1. Скачайте `pc-diag-setup.exe` из
-   [Releases](https://github.com/progerman666/pc-diag/releases/latest).
+   [Releases](https://github.com/evgvorobev/pc-diag/releases/latest).
 2. Запустите, пройдите мастер установки (потребуются права администратора).
 3. Запустите из меню «Пуск» или с рабочего стола.
 
@@ -183,7 +183,7 @@
 **Требования:** Windows 10/11 x64, Python 3.11+.
 
 ```powershell
-git clone https://github.com/progerman666/pc-diag.git
+git clone https://github.com/evgvorobev/pc-diag.git
 cd pc-diag
 python -m venv .venv
 .\.venv\Scripts\Activate.ps1

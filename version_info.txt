@@ -14,11 +14,11 @@ VSVersionInfo(
     StringFileInfo([
       StringTable(
         '040904B0',
-        [StringStruct('CompanyName', 'progerman666'),
+        [StringStruct('CompanyName', 'evgvorobev'),
          StringStruct('FileDescription', 'pc-diag - Windows diagnostics'),
          StringStruct('FileVersion', '1.1.4'),
          StringStruct('InternalName', 'pc-diag'),
-         StringStruct('LegalCopyright', 'MIT License, 2026 progerman666'),
+         StringStruct('LegalCopyright', 'MIT License, 2026 evgvorobev'),
          StringStruct('ProductName', 'pc-diag'),
          StringStruct('ProductVersion', '1.1.4')])
     ]),

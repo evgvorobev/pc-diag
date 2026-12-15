@@ -2,7 +2,7 @@
 
 #define MyAppName "pc-diag"
 #define MyAppVersion "1.1.4"
-#define MyAppPublisher "progerman666"
+#define MyAppPublisher "evgvorobev"
 #define MyAppURL "https://pc-diag.ru"
 #define MyAppExeName "pc-diag.exe"
 
